@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>library display management system | Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-image: url("https://i.pinimg.com/1200x/93/df/15/93df1560097eedb72743d4824ff91fe5.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+    .bg-overlay {
+      background: rgba(0, 0, 0, 0.7);
+    }
+  </style>
+</head>
+<body class="h-screen flex items-center justify-center text-gray-800">
+
+  <!-- Dark overlay -->
+  <div class="absolute inset-0 bg-overlay z-0"></div>
+
+  <!-- Login Card -->
+  <div class="relative z-10 w-full max-w-md p-8 bg-white bg-opacity-95 rounded-xl shadow-lg">
+    <h2 class="text-2xl font-bold text-center mb-6">Welcome to <span class="text-blue-600">lib magt system</span></h2>
+
+    <!-- Login Form -->
+    <form id="loginForm" class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium">Email</label>
+        <input type="email" required placeholder="your@email.com"
+          class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label class="block text-sm font-medium">Password</label>
+        <input type="password" required placeholder="••••••••"
+          class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+
+      <div class="flex justify-between text-sm text-blue-600">
+        <a href="#" onclick="showReset()" class="hover:underline">Forgot password?</a>
+      </div>
+
+      <button type="submit"
+        class="w-full bg-blue-600 text-white p-2 rounded-md hover:bg-blue-700 transition"><a href="/library .html"> log in</a></button>
+    </form>
+
+    <!-- Reset Password Form -->
+    <form id="resetForm" class="space-y-4 hidden mt-6">
+      <h3 class="text-lg font-semibold">Reset Password</h3>
+      <div>
+        <label class="block text-sm font-medium">Email</label>
+        <input type="email" required placeholder="Enter your email"
+          class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500" />
+      </div>
+      <button type="submit"
+        class="w-full bg-green-600 text-white p-2 rounded-md hover:bg-green-700 transition">Send Reset Link</button>
+      <button type="button" onclick="showLogin()"
+        class="w-full text-sm text-gray-600 mt-2 hover:underline">Back to Login</button>
+    </form>
+  </div>
+
+  <script>
+    function showReset() {
+      document.getElementById('loginForm').classList.add('hidden');
+      document.getElementById('resetForm').classList.remove('hidden');
+    }
+    function showLogin() {
+      document.getElementById('resetForm').classList.add('hidden');
+      document.getElementById('loginForm').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>

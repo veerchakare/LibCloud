@@ -1,0 +1,60 @@
+
+
+.user-icon {
+width: 30px;
+border-radius: 100%;
+}
+
+:root {
+
+--offcanvas-width: 270px;
+--topNavbarHeight:56px;
+}
+
+.sidebar-nav {
+width: var(--offcanvas-width) !important ;
+
+
+}
+
+.sidebar-link[aria-expanded=true] .right-icon{
+transform: rotate(180deg);
+
+}
+.sidebar-link .right-icon{
+transition: all 0.5s;
+
+}
+
+
+@media (min-width: 992px) {
+   .offcanvas-backdrp{
+display: none !important;
+
+   }
+    .sidebar-nav{
+transform: none !important;
+visibility: visible !important;
+top: var(--topNavbarHeight) !important;
+
+}
+ 
+.main{ margin-left: var(--offcanvas-width) !important;
+
+
+}
+
+.card {
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+}
+
+
+

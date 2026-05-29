@@ -1,0 +1,48 @@
+<thead class="table-dark">
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Title</th>
+      <th scope="col">Author</th>
+      <th scope="col">Added On</th>
+      <th scope="col">Availability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Computer Networks</td>
+      <td>Andrew S. Tanenbaum</td>
+      <td>02/06/2025</td>
+      <td><span class="badge text-bg-success">Available</span></td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Artificial Intelligence: A Modern Approach</td>
+      <td>Stuart Russell & Peter Norvig</td>
+      <td>04/06/2025</td>
+      <td><span class="badge text-bg-success">Available</span></td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Operating System Concepts</td>
+      <td>Abraham Silberschatz</td>
+      <td>06/06/2025</td>
+      <td><span class="badge text-bg-warning">Limited</span></td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td>Design and Analysis of Algorithms</td>
+      <td>S. K. Basu</td>
+      <td>07/06/2025</td>
+      <td><span class="badge text-bg-success">Available</span></td>
+    </tr>
+    <tr>
+      <th scope="row">5</th>
+      <td>Computer Organization and Architecture</td>
+      <td>William Stallings</td>
+      <td>08/06/2025</td>
+      <td><span class="badge text-bg-danger">Out of Stock</span></td>
+    </tr>
+  </tbody>
+</table>
+</div>
